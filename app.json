@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "Kount",
+    "slug": "kount",
+    "version": "0.0.1",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "scheme": "kount",
+    "splash": {
+      "backgroundColor": "#0F172A"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.kount.app"
+    },
+    "android": {
+      "package": "com.kount.app",
+      "icon": "./assets/icon.png"
+    },
+    "web": {
+      "favicon": "./assets/icon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "12c731e8-4792-4f0d-a88f-c91aada4b499"
+      }
+    }
+  }
+}

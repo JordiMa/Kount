@@ -1,0 +1,24 @@
+GNU AFFERO GENERAL PUBLIC LICENSE
+Version 3, 19 November 2007
+
+Copyright (C) 2026 JordiMa (contact@jordimarzo.fr)
+
+CLAUSE ADDITIONNELLE À LA LICENCE AGPLv3
+
+DROIT DE FORK:
+- Le fork du code source est AUTORISÉ pour usage personnel et non commercial
+- Les forks doivent conserver cette licence et les attributions
+
+CONDITIONS DE MODIFICATION:
+- Les modifications significatives du code source DOIVENT être proposées via Pull Request sur le dépôt officiel (https://github.com/JordiMa/Kount)
+- L'auteur original (JordiMa - contact@jordimarzo.fr) reçoit au minimum 70% des revenus nets générés par l'application ou ses dérivés
+
+UTILISATION COMMERCIALE:
+- L'utilisation commerciale sans autorisation écrite préalable est INTERDITE
+- Contact: contact@jordimarzo.fr pour toute demande d'utilisation commerciale
+
+LICENCE ORIGINALE: GNU Affero General Public License v3.0
+Cette clause s'ajoute aux termes de la licence AGPLv3.
+
+Le texte complet de la licence GNU AGPLv3 est disponible à:
+https://www.gnu.org/licenses/agpl-3.0.txt
